@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RevWorks Diagnostics · car diagnostics and tuning for Windows</title>
+<meta name="description" content="RevWorks turns a Windows laptop and a vLinker / ELM327 adapter into a workshop tool: live data, fault codes in plain words, guided fault finding, coding backups and a map editor.">
+<meta property="og:title" content="RevWorks Diagnostics">
+<meta property="og:description" content="Diagnose. Tune. Fix. From your own laptop.">
+<meta property="og:image" content="https://motionzstudios.github.io/revworks/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,800;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#17191b}
+a{color:#ff4d5e}a:hover{color:#ff7a86}
+.rw-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;color:#fff}
+.rw-btn:hover{color:#fff;filter:brightness(1.1)}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #f1f2f3; background: #17191b; min-height: 100vh">
+
+<header style="background: #2b2f32; border-bottom: 3px solid #d6001c">
+ <div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+  <a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff"><img src="icon.svg" alt="RevWorks" style="width: 44px; height: 44px"><span style="font-weight: 800; font-style: italic; font-size: 22px; letter-spacing: -0.02em">Rev<span style="color: #ff2a3d">Works</span></span></a>
+  <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; align-items: center">
+   <a href="#features" style="color: #d9dcde; text-decoration: none">Features</a>
+   <a href="#pro" style="color: #d9dcde; text-decoration: none">Free vs Pro</a>
+   <a href="#kit" style="color: #d9dcde; text-decoration: none">The kit</a>
+   <a href="#cars" style="color: #d9dcde; text-decoration: none">Cars</a>
+   <a href="#contact" style="color: #d9dcde; text-decoration: none">Contact</a>
+   <a href="#download" class="rw-btn" style="background: #d6001c; min-height: 44px; font-size: 15px">Download free</a>
+  </nav>
+ </div>
+</header>
+
+<section id="top" style="background: radial-gradient(1200px 500px at 70% 0%, #3a1015 0%, #17191b 60%)">
+ <div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 56px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+  <div style="flex: 1 1 420px; min-width: 0">
+   <img src="logo.svg" alt="RevWorks Diagnostics logo" style="width: 100%; max-width: 520px; display: block; border-radius: 12px; margin: 0 0 28px">
+   <h1 style="margin: 0 0 18px; font-size: 52px; line-height: 1.05; font-weight: 800; letter-spacing: -0.03em">Diagnose. Tune. Fix.<br><span style="color: #ff2a3d">From your own laptop.</span></h1>
+   <p style="margin: 0 0 28px; font-size: 19px; line-height: 1.55; color: #c3c7ca; max-width: 560px">RevWorks turns a Windows laptop and a vLinker / ELM327 OBD adapter into a proper workshop tool: live data, fault codes in plain words, guided fault finding, module coding backups and a map editor for tuners.</p>
+   <div style="display: flex; flex-wrap: wrap; gap: 12px">
+    <a href="#download" class="rw-btn" style="background: #d6001c">Download free for Windows</a>
+    <a href="#pro" class="rw-btn" style="background: #33383c; border: 1px solid #4b5054">See what Pro adds</a>
+   </div>
+   <p style="margin: 18px 0 0; font-size: 14px; color: #a9aeb3">Free version included. Try every Pro feature on the built-in virtual cars before you buy.</p>
+  </div>
+  <figure style="flex: 1 1 520px; min-width: 0; margin: 0">
+   <img src="app-live-data.jpg" alt="RevWorks live data screen with engine speed and intake pressure graphed" style="width: 100%; display: block; border-radius: 14px; border: 1px solid #3a3f43; box-shadow: 0 30px 80px rgba(0,0,0,.5)">
+   <figcaption style="font-size: 13px; color: #a9aeb3; margin-top: 10px">Live data on the built-in virtual car.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section id="features" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 24px">
+ <p style="margin: 0 0 8px; color: #ff4d5e; font-weight: 600; letter-spacing: .12em; font-size: 13px">WHAT IT DOES</p>
+ <h2 style="margin: 0 0 36px; font-size: 38px; font-weight: 800; letter-spacing: -0.02em">Everything you reach for in a workshop</h2>
+ <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px">
+  <div style="background: #23272a; border: 1px solid #33383c; border-radius: 16px; padding: 24px">
+   <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ff2a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-6 4 4 8-9"/><path d="M3 21h18"/></svg>
+   <h3 style="margin: 14px 0 8px; font-size: 19px">Live data</h3>
+   <p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">RPM, temperatures, boost, fuel rail, airflow and more, graphed live. Record a drive and save it.</p>
+  </div>
+  <div style="background: #23272a; border: 1px solid #33383c; border-radius: 16px; padding: 24px">
+   <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ff2a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>
+   <h3 style="margin: 14px 0 8px; font-size: 19px">Fault codes in plain words</h3>
+   <p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">About 9,500 standard codes built in, plus VW group codes, with likely causes and freeze-frame data.</p>
+  </div>
+  <div style="background: #23272a; border: 1px solid #33383c; border-radius: 16px; padding: 24px">
+   <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ff2a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>
+   <h3 style="margin: 14px 0 8px; font-size: 19px">Fault finder</h3>
+   <p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">Guided tests for won&#39;t start, starts then dies and cutting out: battery, crank signal, fuel pressure, immobiliser.</p>
+  </div>
+  <div style="background: #23272a; border: 1px solid #33383c; border-radius: 16px; padding: 24px">
+   <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ff2a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+   <h3 style="margin: 14px 0 8px; font-size: 19px">All modules</h3>
+   <p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">Scan engine, gearbox, ABS, airbag, dash and body modules, read and clear their codes.</p>
+  </div>
+  <div style="background: #23272a; border: 1px solid #33383c; border-radius: 16px; padding: 24px">
+   <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ff2a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 19h16"/></svg>
+   <h3 style="margin: 14px 0 8px; font-size: 19px">Coding backups</h3>
+   <p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">Save every module&#39;s coding before you change anything, compare it later and restore it.</p>
+  </div>
+  <div style="background: #23272a; border: 1px solid #33383c; border-radius: 16px; padding: 24px">
+   <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ff2a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+   <h3 style="margin: 14px 0 8px; font-size: 19px">Map editor</h3>
+   <p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">Finds the maps in an ECU file, shows them as tables and 3D, compares with the stock file and keeps every version safe.</p>
+  </div>
+  <div style="background: #23272a; border: 1px solid #33383c; border-radius: 16px; padding: 24px">
+   <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ff2a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a8 8 0 1116 0"/><path d="M12 16l4-5"/></svg>
+   <h3 style="margin: 14px 0 8px; font-size: 19px">Performance</h3>
+   <p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">0–100 and 80–120 timers, full-throttle pull logger and a road dyno estimate. Compare stock against Stage 1.</p>
+  </div>
+  <div style="background: #23272a; border: 1px solid #33383c; border-radius: 16px; padding: 24px">
+   <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ff2a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg>
+   <h3 style="margin: 14px 0 8px; font-size: 19px">Customer reports</h3>
+   <p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">Print a clean vehicle health and ITV pre-check report with your business name on it.</p>
+  </div>
+ </div>
+</section>
+
+<section id="pro" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 24px">
+ <p style="margin: 0 0 8px; color: #ff4d5e; font-weight: 600; letter-spacing: .12em; font-size: 13px">FREE VS PRO</p>
+ <h2 style="margin: 0 0 12px; font-size: 38px; font-weight: 800; letter-spacing: -0.02em">Start free. Unlock Pro when you need it.</h2>
+ <p style="margin: 0 0 30px; color: #b9bdc0; font-size: 17px; max-width: 720px; line-height: 1.55">One Pro key works on one laptop, for life, with free updates. Launch price. Every Pro feature can be tried on the virtual cars first.</p>
+ <div style="display: flex; flex-wrap: wrap; gap: 18px">
+  <div style="flex: 1 1 320px; min-width: 0; background: #23272a; border: 1px solid #33383c; border-radius: 18px; padding: 28px">
+   <h3 style="margin: 0 0 4px; font-size: 24px">Free</h3>
+   <p style="margin: 0 0 18px; color: #a9aeb3">For checking your own car</p>
+   <ul style="margin: 0; padding-left: 20px; line-height: 2; color: #d9dcde">
+    <li>Connect any vLinker / ELM327 adapter</li>
+    <li>Live data and graphs</li>
+    <li>Read fault codes with meanings</li>
+    <li>Car info, garage and code library</li>
+    <li>All Pro features on the virtual cars</li>
+   </ul>
+   <a href="#download" class="rw-btn" style="background: #33383c; border: 1px solid #4b5054; margin-top: 24px">Download free</a>
+  </div>
+  <div style="flex: 1 1 320px; min-width: 0; background: #23272a; border: 2px solid #d6001c; border-radius: 18px; padding: 28px">
+   <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0 0 4px; font-size: 24px">Pro</h3><span style="font-size: 24px; font-weight: 800">€59</span></div>
+   <p style="margin: 0 0 18px; color: #a9aeb3">For mechanics and tuners · lifetime licence</p>
+   <ul style="margin: 0; padding-left: 20px; line-height: 2; color: #d9dcde">
+    <li>Everything in Free</li>
+    <li>Clear fault codes</li>
+    <li>All modules scan and clear</li>
+    <li>Fault finder and VW / Audi diesel tests</li>
+    <li>Coding backup and restore</li>
+    <li>Performance, pull logger and road dyno</li>
+    <li>Map editor with ECU file vault</li>
+    <li>Printable customer reports</li>
+   </ul>
+   <a href="#contact" class="rw-btn" style="background: #d6001c; margin-top: 24px">Get a Pro key</a>
+  </div>
+ </div>
+</section>
+
+<section id="kit" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 24px">
+ <div style="background: linear-gradient(135deg, #2b2f32, #1f2224); border: 1px solid #3a3f43; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 36px; align-items: center">
+  <div style="flex: 1 1 420px; min-width: 0">
+   <p style="margin: 0 0 8px; color: #ff4d5e; font-weight: 600; letter-spacing: .12em; font-size: 13px">THE REVWORKS KIT</p>
+   <h2 style="margin: 0 0 14px; font-size: 36px; font-weight: 800; letter-spacing: -0.02em">Ready to plug in and go</h2>
+   <p style="margin: 0 0 20px; color: #c3c7ca; font-size: 17px; line-height: 1.6">A laptop with RevWorks Pro already installed and activated, plus a vLinker USB adapter, set up and tested. Open the lid, plug into the car, press Connect.</p>
+   <ul style="margin: 0 0 24px; padding-left: 20px; line-height: 2; color: #d9dcde">
+    <li>Laptop with RevWorks Pro (lifetime key)</li>
+    <li>vLinker FS USB adapter</li>
+    <li>Set up and tested before it ships</li>
+   </ul>
+   <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center"><span style="font-size: 20px; font-weight: 600">Ask for a price</span><a href="#contact" class="rw-btn" style="background: #d6001c">Ask about a kit</a></div>
+  </div>
+  <img src="icon.svg" alt="" style="flex: 0 1 300px; min-width: 0; width: 300px; max-width: 100%; display: block; margin: 0 auto">
+ </div>
+</section>
+
+<section id="cars" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 24px">
+ <p style="margin: 0 0 8px; color: #ff4d5e; font-weight: 600; letter-spacing: .12em; font-size: 13px">WHICH CARS</p>
+ <h2 style="margin: 0 0 30px; font-size: 38px; font-weight: 800; letter-spacing: -0.02em">Works with most cars from 2001 on</h2>
+ <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px">
+  <div style="border-left: 3px solid #d6001c; padding: 4px 0 4px 18px"><h3 style="margin: 0 0 6px; font-size: 18px">Any OBD-II / EOBD car</h3><p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">Petrol cars from about 2001 and diesels from about 2004 in Europe, 1996 on in the US.</p></div>
+  <div style="border-left: 3px solid #d6001c; padding: 4px 0 4px 18px"><h3 style="margin: 0 0 6px; font-size: 18px">VW, Audi, Seat, Skoda</h3><p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">Extra depth for VW group cars: TP2.0 over CAN, K-line, and KW1281 with a KKL cable for older models.</p></div>
+  <div style="border-left: 3px solid #d6001c; padding: 4px 0 4px 18px"><h3 style="margin: 0 0 6px; font-size: 18px">Trucks and quads</h3><p style="margin: 0; color: #b9bdc0; line-height: 1.55; font-size: 15px">J1939 heavy vehicles and a wiring guide for quads and ATVs.</p></div>
+ </div>
+ <p style="margin: 28px 0 0; color: #a9aeb3; font-size: 14px; line-height: 1.6; max-width: 820px">RevWorks does not remove or disable emissions equipment (DPF, EGR, AdBlue), change mileage or touch immobilisers. Map editing is for qualified tuners; always keep the original file.</p>
+</section>
+
+<section id="download" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 24px">
+ <div style="background: #d6001c; border-radius: 22px; padding: 44px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+  <div style="flex: 1 1 420px; min-width: 0">
+   <h2 style="margin: 0 0 8px; font-size: 34px; font-weight: 800; letter-spacing: -0.02em; color: #fff">Download RevWorks for Windows</h2>
+   <p style="margin: 0; color: #ffe3e6; font-size: 16px; line-height: 1.55">Windows 10 or 11 · about 115 MB · updates itself when a new version is out.</p>
+  </div>
+  <a href="download/RevWorks-Diagnostics-Setup-2.7.1.exe" download class="rw-btn" style="background: #17191b; min-height: 56px; padding: 0 28px; font-size: 17px">Download free</a>
+ </div>
+</section>
+
+<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 72px">
+ <h2 style="margin: 0 0 12px; font-size: 38px; font-weight: 800; letter-spacing: -0.02em">Get in touch</h2>
+ <p style="margin: 0 0 24px; color: #b9bdc0; font-size: 17px; line-height: 1.55; max-width: 640px">For a Pro key, a kit, or help with a car. To buy a key, send your laptop ID from RevWorks (How to use → Enter licence key).</p>
+ <div style="display: flex; flex-wrap: wrap; gap: 12px">
+  <a href="mailto:kjek98@gmail.com?subject=RevWorks" class="rw-btn" style="background: #d6001c">Email us</a>
+  <a href="https://www.instagram.com/rev__works/" target="_blank" rel="noopener" class="rw-btn" style="background: #33383c; border: 1px solid #4b5054">Instagram</a>
+ </div>
+</section>
+
+<footer style="background: #111314; border-top: 1px solid #2b2f32">
+ <div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; color: #a9aeb3; font-size: 14px">
+  <span>© 2026 RevWorks</span>
+  <span>vLinker is a trademark of its owner. RevWorks is not linked to any car maker.</span>
+ </div>
+</footer>
+
+</div>
+</body>
+</html>
