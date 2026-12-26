@@ -1,8 +1,8 @@
 {
- "version": "2.7.1",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.7.1.exe",
- "sha256": "632b08686d44995a5f1b9169ec2df56bd5dea430458dcf694c980957e0b0b6a7",
- "size": 99443785,
- "notes": "Updates now come from the RevWorks website",
- "sig": "bHt2EajtzcXK9XMM4GU6uOHTYI85w3586QiDHJm6SA3Ot7FF90gT0fDHKovZhBEThBoO1jkUPMX0Sj4b9cfGCQ=="
+ "version": "2.8.0",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.8.0.exe",
+ "sha256": "d223f38355052df0c5bec2ed533f164ea2bf26ce5d02d02671774c42808f9755",
+ "size": 99545867,
+ "notes": "13 languages: pick yours next to Guide. Gumroad keys ready.",
+ "sig": "4p9UlAnE3crlm1bAfsjWsa4DeK+u9I1zPTKCby9IzgCt7uP1foqGDws3efJrtEEfXy5CpeM5vsUqT51HZeoxBw=="
 }
