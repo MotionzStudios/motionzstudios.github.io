@@ -1,8 +1,8 @@
 {
- "version": "2.8.0",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.8.0.exe",
- "sha256": "d223f38355052df0c5bec2ed533f164ea2bf26ce5d02d02671774c42808f9755",
- "size": 99545867,
- "notes": "13 languages: pick yours next to Guide. Gumroad keys ready.",
- "sig": "4p9UlAnE3crlm1bAfsjWsa4DeK+u9I1zPTKCby9IzgCt7uP1foqGDws3efJrtEEfXy5CpeM5vsUqT51HZeoxBw=="
+ "version": "2.9.0",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.0.exe",
+ "sha256": "bfe50340970378c4b612de48e4c22f85ea6e119992d5248f88a650d99ec351d0",
+ "size": 99543562,
+ "notes": "New: My dashboard in Live data. Build your own gauges (dial, big number, bar) with warning limits, full screen for the car, and custom readings (extended PIDs).",
+ "sig": "w86My9+LNrR/FNDOKbLK/WkzbcMFJ86OmxX+uhIkY2dLgCLqQaeE4hS72hjjkyyoV5gutibkNR8IFKiH9emjAg=="
 }
