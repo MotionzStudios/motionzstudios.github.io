@@ -1,8 +1,8 @@
 {
- "version": "2.9.7",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.7.exe",
- "sha256": "efd915981d16899c85177b2773dd95bbdf38b2abab1be8b046afce465349d2bc",
- "size": 99616822,
- "notes": "Automatic updates: new versions download in the background and install by themselves when you close RevWorks (or press Install now). The first-start terms are now in all 13 languages.",
- "sig": "9z18apHsy/sd2uXP92ul5bg0gDOReSt9TA5NFdnru3TseqtlDti2LwBmfRleW2UCQyq9/HzqHMeMUdYPW7DmBg=="
+ "version": "2.9.8",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.8.exe",
+ "sha256": "42ba2c5e1c93b7a49123a63126e368e9490583bb36d396c80db78f2b082ac239",
+ "size": 99584468,
+ "notes": "Smoother live data: fast readings (rpm, speed, boost, air flow) update more often, slow ones (temperatures, distances) less often, and dashboard needles glide between readings. Quicker answers on newer CAN cars.",
+ "sig": "h33abjt43YooWuTmcjaFyLpq0R+5GuOaFIm7a6sl4UqAMf+fSFhwAQMeaCTOa5vMvuX3WLsPBkdmuH0LZNtoCA=="
 }
