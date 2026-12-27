@@ -1,8 +1,8 @@
 {
- "version": "2.9.6",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.6.exe",
- "sha256": "a7756dbfe7fc3fe9accd4ecf08f6ce6d603b183de87058fb6736ff33e3ea20d0",
- "size": 99576645,
- "notes": "Updates now download in the background: when one is ready, just press Install now. New: the RevWorks terms are shown once at first start.",
- "sig": "o1Uw+zFZyjUok60Sb1Thx0asejysedY4QSZ8gwfgKxGhhaTCD98EcxVAnJLQge6s0vBChqXdvuVZ0sQMXY1sBA=="
+ "version": "2.9.7",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.7.exe",
+ "sha256": "efd915981d16899c85177b2773dd95bbdf38b2abab1be8b046afce465349d2bc",
+ "size": 99616822,
+ "notes": "Automatic updates: new versions download in the background and install by themselves when you close RevWorks (or press Install now). The first-start terms are now in all 13 languages.",
+ "sig": "9z18apHsy/sd2uXP92ul5bg0gDOReSt9TA5NFdnru3TseqtlDti2LwBmfRleW2UCQyq9/HzqHMeMUdYPW7DmBg=="
 }
