@@ -1,8 +1,8 @@
 {
- "version": "2.9.1",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.1.exe",
- "sha256": "43a7aa1af974fb60829d7e0f5a10deae4ad110aacfb6b9dda2d01d3b49b4dfb4",
- "size": 99618891,
- "notes": "New: maker fault code meanings for Nissan, Ford, Toyota, Honda, Mazda, Kia, Mercedes, Jaguar, Subaru, Mitsubishi, Chrysler/Jeep/Dodge and Suzuki. Fix: explaining a maker code on a make without a list no longer fails.",
- "sig": "ojF8mzSbryiSpea7DVv9AvpmrT4OQRRl11b52i0RkuRFjzOCx404/z0epUOCsF5epHvBT3KiS5/mPWcEJ94PDw=="
+ "version": "2.9.6",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.6.exe",
+ "sha256": "a7756dbfe7fc3fe9accd4ecf08f6ce6d603b183de87058fb6736ff33e3ea20d0",
+ "size": 99576645,
+ "notes": "Updates now download in the background: when one is ready, just press Install now. New: the RevWorks terms are shown once at first start.",
+ "sig": "o1Uw+zFZyjUok60Sb1Thx0asejysedY4QSZ8gwfgKxGhhaTCD98EcxVAnJLQge6s0vBChqXdvuVZ0sQMXY1sBA=="
 }
