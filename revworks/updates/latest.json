@@ -1,8 +1,8 @@
 {
- "version": "2.9.8",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.8.exe",
- "sha256": "42ba2c5e1c93b7a49123a63126e368e9490583bb36d396c80db78f2b082ac239",
- "size": 99584468,
- "notes": "Smoother live data: fast readings (rpm, speed, boost, air flow) update more often, slow ones (temperatures, distances) less often, and dashboard needles glide between readings. Quicker answers on newer CAN cars.",
- "sig": "h33abjt43YooWuTmcjaFyLpq0R+5GuOaFIm7a6sl4UqAMf+fSFhwAQMeaCTOa5vMvuX3WLsPBkdmuH0LZNtoCA=="
+ "version": "2.9.9",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.9.exe",
+ "sha256": "3cbe4844ad1abd961069e6e782e09b2093ea1fbb3e5f1294deb711e44f053451",
+ "size": 99603995,
+ "notes": "More car makes: Hyundai/Kia, Fiat, Volvo and Porsche fault codes, plus 3,300 extra maker codes. New Trip & fuel tab (Pro): fuel left, range in km or miles, real fuel use from fill-ups, service reminders. Licence keys bought on Gumroad now work.",
+ "sig": "WeMMHrxdCWRq3DxScqv4tUdTBv70cJ0uD6iS5qTEabi6jKilqw2ZceQk3ZCBXuKhfXoaA/FZdiMjNeD91j4GCQ=="
 }
