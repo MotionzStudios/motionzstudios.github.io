@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Saira+Condensed:ital,wght@0,800;1,900&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png">
+<title>Join my TrailFog crew</title>
+<meta name="description" content="You've been invited to ride with a crew on TrailFog, the fog-of-war trail map for riders.">
+<meta property="og:title" content="Join my TrailFog crew">
+<meta property="og:description" content="The map is hidden. Ride to reveal it. Tap to join the crew.">
+<meta property="og:image" content="https://motionzstudios.github.io/icon.png">
+<meta property="og:url" content="https://motionzstudios.github.io/join.html">
+<meta name="apple-itunes-app" content="app-id=6827783039">
+<style>
+.code{font:italic 900 clamp(48px,14vw,76px)/1 "Saira Condensed","Arial Narrow",sans-serif;letter-spacing:6px;color:var(--cream);margin:6px 0 4px}
+.steps{margin:0;padding-left:22px}
+.steps li{margin:6px 0}
+button.btn{border:0;cursor:pointer}
+.btn:focus-visible{outline:3px solid #F2A93B;outline-offset:2px}
+</style></head>
+<body><div class="wrap"><header><a href="./"><svg width="52" height="52" viewBox="0 0 512 512" aria-hidden="true"><path d="M92 104 Q256 34 420 104 L394 384 Q256 474 118 384 Z" fill="#E8362B" stroke="#FFF4E0" stroke-width="22" stroke-linejoin="round"/><g transform="translate(264 338) skewX(-12) translate(-256 -330)" fill="#1A1F27"><rect x="128" y="140" width="112" height="44"/><rect x="162" y="140" width="44" height="190"/><rect x="258" y="140" width="44" height="190"/><rect x="258" y="140" width="120" height="44"/><rect x="258" y="218" width="98" height="40"/></g><g transform="translate(256 330) skewX(-12) translate(-256 -330)" fill="#FFF4E0"><rect x="128" y="140" width="112" height="44"/><rect x="162" y="140" width="44" height="190"/><rect x="258" y="140" width="44" height="190"/><rect x="258" y="140" width="120" height="44"/><rect x="258" y="218" width="98" height="40"/></g></svg><span class="brand">TRAILFOG</span></a></header>
+<h1 id="h1">YOU'RE INVITED.<br><span>RIDE WITH THE CREW.</span></h1>
+<p class="lead" id="lead">Everyone in a crew sees each other's trails clear on the map. Join, ride, and see who explores the most.</p>
+<div class="card" id="codecard" hidden><p id="codelabel" style="margin:0">Crew code</p><div class="code" id="code"></div>
+<a class="btn" id="open" href="#">OPEN IN TRAILFOG</a><button class="btn alt" id="copy" type="button">COPY CODE</button></div>
+<h2 id="noapp">Don't have TrailFog yet?</h2>
+<ol class="steps"><li id="s1">Get TrailFog free on the App Store.</li><li id="s2">Open it, then go to menu → Group → Join.</li><li id="s3">Enter the crew code above.</li></ol>
+<a class="btn" id="store" href="https://apps.apple.com/app/id6827783039">GET TRAILFOG FREE</a>
+<p id="android" style="margin-top:10px">Android version coming soon.</p>
+<footer><a href="./">Support</a><a href="privacy.html">Privacy policy</a><br>© 2026 Motionz Studios</footer></div>
+<script>
+{
+const T = {
+ es: ["TE HAN INVITADO.<br><span>RUEDA CON EL GRUPO.</span>", "En un grupo, todos ven cómo se despejan los senderos de los demás en el mapa. Únete, rueda y mira quién explora más.", "Código del grupo", "ABRIR EN TRAILFOG", "COPIAR CÓDIGO", "¿Aún no tienes TrailFog?", "Descarga TrailFog gratis en el App Store.", "Ábrela y ve a menú → Grupo → Unirse.", "Introduce el código del grupo de arriba.", "DESCARGA TRAILFOG GRATIS", "La versión para Android llegará pronto.", "COPIADO"],
+ fr: ["VOUS ÊTES INVITÉ.<br><span>ROULEZ AVEC LE GROUPE.</span>", "Dans un groupe, chacun voit les chemins des autres se dévoiler sur la carte. Rejoignez, roulez et voyez qui explore le plus.", "Code du groupe", "OUVRIR DANS TRAILFOG", "COPIER LE CODE", "Pas encore TrailFog ?", "Téléchargez TrailFog gratuitement sur l'App Store.", "Ouvrez-la, puis menu → Groupe → Rejoindre.", "Saisissez le code du groupe ci-dessus.", "TÉLÉCHARGER TRAILFOG", "La version Android arrive bientôt.", "COPIÉ"],
+ de: ["DU BIST EINGELADEN.<br><span>FAHR MIT DER CREW.</span>", "In einer Crew sieht jeder, wie sich die Wege der anderen auf der Karte lichten. Tritt bei, fahr los und sieh, wer am meisten entdeckt.", "Crew-Code", "IN TRAILFOG ÖFFNEN", "CODE KOPIEREN", "Noch kein TrailFog?", "Lade TrailFog kostenlos im App Store.", "Öffne die App, dann Menü → Gruppe → Beitreten.", "Gib den Crew-Code von oben ein.", "TRAILFOG GRATIS LADEN", "Die Android-Version kommt bald.", "KOPIERT"],
+ it: ["SEI INVITATO.<br><span>GIRA CON LA CREW.</span>", "In una crew ognuno vede i sentieri degli altri scoprirsi sulla mappa. Entra, gira e scopri chi esplora di più.", "Codice della crew", "APRI IN TRAILFOG", "COPIA CODICE", "Non hai ancora TrailFog?", "Scarica TrailFog gratis dall'App Store.", "Aprila, poi menu → Gruppo → Entra.", "Inserisci il codice della crew qui sopra.", "SCARICA TRAILFOG GRATIS", "La versione Android arriverà presto.", "COPIATO"],
+ pt: ["FOSTE CONVIDADO.<br><span>ANDA COM O GRUPO.</span>", "Num grupo, todos veem os trilhos dos outros a desvendar-se no mapa. Entra, anda e vê quem explora mais.", "Código do grupo", "ABRIR NO TRAILFOG", "COPIAR CÓDIGO", "Ainda não tens o TrailFog?", "Descarrega o TrailFog grátis na App Store.", "Abre-o e vai a menu → Grupo → Entrar.", "Escreve o código do grupo acima.", "DESCARREGA O TRAILFOG", "A versão Android chega em breve.", "COPIADO"],
+ nl: ["JE BENT UITGENODIGD.<br><span>RIJ MET DE CREW.</span>", "In een crew ziet iedereen elkaars paden op de kaart tevoorschijn komen. Doe mee, rij en zie wie het meest ontdekt.", "Crewcode", "OPENEN IN TRAILFOG", "CODE KOPIËREN", "Nog geen TrailFog?", "Download TrailFog gratis in de App Store.", "Open de app en ga naar menu → Groep → Deelnemen.", "Vul de crewcode hierboven in.", "DOWNLOAD TRAILFOG GRATIS", "De Android-versie komt binnenkort.", "GEKOPIEERD"],
+ pl: ["MASZ ZAPROSZENIE.<br><span>JEDŹ Z EKIPĄ.</span>", "W ekipie każdy widzi, jak szlaki pozostałych odkrywają się na mapie. Dołącz, jedź i zobacz, kto odkrywa najwięcej.", "Kod ekipy", "OTWÓRZ W TRAILFOG", "KOPIUJ KOD", "Nie masz jeszcze TrailFog?", "Pobierz TrailFog za darmo z App Store.", "Otwórz aplikację, potem menu → Grupa → Dołącz.", "Wpisz kod ekipy z góry.", "POBIERZ TRAILFOG ZA DARMO", "Wersja na Androida już wkrótce.", "SKOPIOWANO"],
+ lv: ["TEVI UZAICINĀJA.<br><span>BRAUC AR KOMANDU.</span>", "Komandā katrs redz, kā citu takas atklājas kartē. Pievienojies, brauc un redzi, kurš izpēta visvairāk.", "Komandas kods", "ATVĒRT TRAILFOG", "KOPĒT KODU", "Vēl nav TrailFog?", "Lejupielādē TrailFog bez maksas App Store.", "Atver to un ej uz izvēlne → Grupa → Pievienoties.", "Ievadi komandas kodu augstāk.", "LEJUPIELĀDĒT TRAILFOG", "Android versija drīzumā.", "NOKOPĒTS"]
+};
+const $ = (i) => document.getElementById(i);
+const lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+let copied = 'COPIED';
+const t = T[lang];
+if (t) {
+  document.documentElement.lang = lang;
+  $('h1').innerHTML = t[0];
+  ['lead', 'codelabel', 'open', 'copy', 'noapp', 's1', 's2', 's3', 'store', 'android'].forEach((id, i) => { $(id).textContent = t[i + 1]; });
+  copied = t[11];
+}
+const code = (new URLSearchParams(location.search).get('c') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
+if (code.length >= 4) {
+  $('code').textContent = code;
+  $('open').href = 'trailfog://join?c=' + code;
+  $('codecard').hidden = false;
+  if (!t) $('s3').textContent = 'Enter the crew code ' + code + '.';
+} else {
+  $('s3').textContent = t ? t[8] : 'Enter the crew code your mate sent you.';
+}
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(code); $('copy').textContent = copied; } catch (e) {}
+});
+}
+</script></body></html>
