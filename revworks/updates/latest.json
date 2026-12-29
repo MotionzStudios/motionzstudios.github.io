@@ -1,8 +1,8 @@
 {
- "version": "2.9.9",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-2.9.9.exe",
- "sha256": "3cbe4844ad1abd961069e6e782e09b2093ea1fbb3e5f1294deb711e44f053451",
- "size": 99603995,
- "notes": "More car makes: Hyundai/Kia, Fiat, Volvo and Porsche fault codes, plus 3,300 extra maker codes. New Trip & fuel tab (Pro): fuel left, range in km or miles, real fuel use from fill-ups, service reminders. Licence keys bought on Gumroad now work.",
- "sig": "WeMMHrxdCWRq3DxScqv4tUdTBv70cJ0uD6iS5qTEabi6jKilqw2ZceQk3ZCBXuKhfXoaA/FZdiMjNeD91j4GCQ=="
+ "version": "3.0.0",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-3.0.0.exe",
+ "sha256": "bd8ce818f5725799bfc7ddccfc3e404b18e9cdf13ee315f582df4ba271a3ca9e",
+ "size": 99609682,
+ "notes": "Coding: new Change bits editor for VW group modules (about 2008 on): turn coding bits on and off byte by byte, with backup, read-back check and one-press put back. Airbag modules are protected. Fault finder: the full-load pull now starts recording by itself at full throttle, tells you when to lift off, stops by itself and sets the airflow limit for your engine. Petrol and non-VW cars go to the Performance pull logger automatically.",
+ "sig": "oRTE5o3qan8s/zrfX7+aF0RBP9IVW2pcOruOogAy2hZzdUL4GdagQMXl7xoGvQVlsND2b+8CPgpM16mrkzQUBA=="
 }
