@@ -1,8 +1,8 @@
 {
- "version": "3.0.0",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-3.0.0.exe",
- "sha256": "bd8ce818f5725799bfc7ddccfc3e404b18e9cdf13ee315f582df4ba271a3ca9e",
- "size": 99609682,
- "notes": "Coding: new Change bits editor for VW group modules (about 2008 on): turn coding bits on and off byte by byte, with backup, read-back check and one-press put back. Airbag modules are protected. Fault finder: the full-load pull now starts recording by itself at full throttle, tells you when to lift off, stops by itself and sets the airflow limit for your engine. Petrol and non-VW cars go to the Performance pull logger automatically.",
- "sig": "oRTE5o3qan8s/zrfX7+aF0RBP9IVW2pcOruOogAy2hZzdUL4GdagQMXl7xoGvQVlsND2b+8CPgpM16mrkzQUBA=="
+ "version": "3.0.1",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-3.0.1.exe",
+ "sha256": "4e9755e7849d15814b036d972fd10ca48a21c2a8ff59f4480d5c661955bbf20b",
+ "size": 99627656,
+ "notes": "Pull logger: now starts by itself on cars that report the pedal at about 80% flat out, talks you through each pull (Ready, Recording, Lift off, Done) and stops by itself. Fills in a typical weight for your car. New pull check after each pull: timing drops (possible knock), fuel trims, lambda and intake air temperature, plus a plain before-and-after summary. Map editor: new 'Before you write this file' check compares your edited file with the original and warns about big or unexpected changes.",
+ "sig": "VpuNCYTRtnw2n5LEMVFOqsZxHHX1FMeukqhYT90EYiV7aRrOawBIKqFMT4ruH3tdVVrJfdrPxQo4vmOVhy1JAQ=="
 }
