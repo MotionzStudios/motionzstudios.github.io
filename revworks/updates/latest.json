@@ -1,8 +1,8 @@
 {
- "version": "3.0.1",
- "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-3.0.1.exe",
- "sha256": "4e9755e7849d15814b036d972fd10ca48a21c2a8ff59f4480d5c661955bbf20b",
- "size": 99627656,
- "notes": "Pull logger: now starts by itself on cars that report the pedal at about 80% flat out, talks you through each pull (Ready, Recording, Lift off, Done) and stops by itself. Fills in a typical weight for your car. New pull check after each pull: timing drops (possible knock), fuel trims, lambda and intake air temperature, plus a plain before-and-after summary. Map editor: new 'Before you write this file' check compares your edited file with the original and warns about big or unexpected changes.",
- "sig": "VpuNCYTRtnw2n5LEMVFOqsZxHHX1FMeukqhYT90EYiV7aRrOawBIKqFMT4ruH3tdVVrJfdrPxQo4vmOVhy1JAQ=="
+ "version": "3.0.2",
+ "url": "https://motionzstudios.github.io/revworks/download/RevWorks-Diagnostics-Setup-3.0.2.exe",
+ "sha256": "30f996808ac8a75dd9091ed0db0dfd29ca476a906cca75632a5ed502b71dfb21",
+ "size": 99617722,
+ "notes": "Power and torque estimates now work on cars without an air-flow sensor (many TFSI/TSI petrols): worked out from intake pressure, revs, intake temperature and engine size. Petrol or diesel is now picked per car. Pull check no longer mistakes lift-off for knock.",
+ "sig": "x/8F+TD2Z6lDoJ/8ojDet36cbg/JINXOwHNYZ61UPsBH6euSu0QWbLHf/XrVwYEknqOUiyD3r7P/geINa1ZiAQ=="
 }
